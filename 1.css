@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.logo img {
+    width: 5%;
+}
+
+.barra_de_navegacao {
+    display: flex;
+    justify-content: center;
+}
+
+.barra_de_navegacao img {
+   width: 100%;
+   z-index: 2;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    margin-top: -11%;
+
+}
+
+.banner img {
+    width: 100%;
+}
+
+.barra_de_baixar {
+    display: flex;
+    justify-content: center;
+}
+
+.barra_de_baixar img {
+    width: 100%;
+    z-index: 3;
+    margin-top: -7%;
+}
+
+.botoes_barra {
+    display: flex;
+    padding: 0 10px;
+    justify-content: space-between;
+}
+
+.botoes_barra img {
+    z-index: 4;
+    margin-top: -20%;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+.botoes_barra img:hover {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    -webkit-filter: drop-shadow(15px 10px 5px rgba(0,0,0,.3));
+    filter : drop-shadow(15px 10px 5px rgba(0,0,0,.3))
+}
+
+.triangulosp {
+    display: flex;
+    justify-content: right;
+}
+
+.triangulosp img {
+    width: 68%;
+}
+
+.ondas2 {
+    display: flex;
+    justify-content: center;
+}
+
+.ondas2 img {
+    width: 100%;
+    margin-top: -28%;
+}
+
